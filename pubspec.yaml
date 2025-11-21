@@ -1,0 +1,36 @@
+name: mini_lead_manager
+description: Mini Lead Manager App - Internship assignment
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons:  ^1.0.8
+  provider: ^6.0.5
+  sqflite: ^2.2.8+4
+  path_provider: ^2.0.14
+  path: ^1.8.3
+  intl: ^0.18.1
+  shared_preferences: ^2.1.1
+  lottie: ^2.7.0
+  audioplayers: ^5.2.0
+  file_selector: ^1.0.3
+  open_filex: ^4.4.0
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/lottie/success.json
+    - assets/sounds/click.mp3
+#    - assets/images/app_icon.png
